@@ -1,0 +1,60 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.1",
+    "cpu_count": 16
+  },
+  "simulation_parameters": {
+    "clients": 50,
+    "horizon_months": 24,
+    "seed": 42,
+    "market_regime": "mixed",
+    "three_minute_limit_seconds": 180.0
+  },
+  "execution_metrics": {
+    "total_wall_time_seconds": 31.9868,
+    "within_three_minute_target": true,
+    "clients_processed": 50,
+    "months_completed": 24,
+    "transactions_evaluated": 6413,
+    "approved_executed_trades": 6413,
+    "rejected_trades": 0,
+    "compliance_breaches": 0,
+    "mean_compliance_latency_ms": 0.3727,
+    "p95_compliance_latency_ms": 0.4981,
+    "mean_execution_latency_ms": 1.443,
+    "rss_memory_before_mb": 128.39,
+    "rss_memory_after_mb": 135.75
+  },
+  "portfolio_outcomes": {
+    "initial_total_aum": 59850000.0,
+    "ending_total_aum": 96720638.59,
+    "total_return_pct": 61.61,
+    "average_sharpe_ratio": 1.8421,
+    "average_max_drawdown_pct": 4.0912,
+    "worst_client_max_drawdown_pct": 5.69,
+    "category_summary": {
+      "conservative": {
+        "count": 17,
+        "avg_return_pct": 21.58,
+        "avg_volatility_pct": 6.04,
+        "avg_sharpe": 1.002,
+        "avg_max_drawdown_pct": 2.52
+      },
+      "moderate": {
+        "count": 17,
+        "avg_return_pct": 75.44,
+        "avg_volatility_pct": 10.46,
+        "avg_sharpe": 2.26,
+        "avg_max_drawdown_pct": 4.37
+      },
+      "aggressive": {
+        "count": 16,
+        "avg_return_pct": 102.79,
+        "avg_volatility_pct": 14.61,
+        "avg_sharpe": 2.291,
+        "avg_max_drawdown_pct": 5.47
+      }
+    }
+  }
+}
