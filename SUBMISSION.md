@@ -4,9 +4,9 @@ Candidate Name: Kuruva Hemanth Kumar
 
 Institution & Roll Identifier: VIT-AP University | 23BCE9578
 
-GitHub Repository Link: PENDING_GITHUB_PUSH
+GitHub Repository Link: https://github.com/Hemanth-kuruva/AegisQuant
 
-Target Commit Hash: PENDING_FINAL_COMMIT
+Target Commit Hash: 63d22bb25a63c4d8f93c3cfca0de7d1596e444b8
 
 ## 1. Problem Definition
 
